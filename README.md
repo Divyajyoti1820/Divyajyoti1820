@@ -108,7 +108,6 @@
 </tr>
 </table>
 
-<p align="center"><sub>DIVYA JYOTI · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
 
 ## Experience
 
